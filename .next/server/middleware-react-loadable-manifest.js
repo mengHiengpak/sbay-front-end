@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app\\\\profile\\\\[id]\\\\page.jsx -> @/app/lib/localFriends\":{\"id\":\"app\\\\profile\\\\[id]\\\\page.jsx -> @/app/lib/localFriends\",\"files\":[]}}"
